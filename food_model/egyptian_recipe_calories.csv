@@ -1,0 +1,14 @@
+dish_id,display_name,portion_g,calories_kcal,calories_per_100g,recipe_note,source_name,source_url
+koshari,Koshari,564,628,111.35,Typical portion,DEXTRA,https://dextra.fitness/egyptian-food-calories
+macarona_bechamel,Macarona Bechamel,551,550,99.82,Lightened recipe,DEXTRA,https://dextra.fitness/egyptian-food-calories
+fattah_beef,Egyptian Fattah with Beef,433,571,131.87,Lightened recipe,DEXTRA,https://dextra.fitness/egyptian-food-calories
+molokhia_chicken_rice,Molokhia with Chicken and Rice,537,509,94.79,Typical portion,DEXTRA,https://dextra.fitness/egyptian-food-calories
+mahshi_kousa,Mahshi Kousa,600,404,67.33,Typical portion,DEXTRA,https://dextra.fitness/egyptian-food-calories
+hawawshi,Hawawshi,432,488,112.96,Baked lean-beef recipe,DEXTRA,https://dextra.fitness/egyptian-food-calories
+ful_medames,Ful Medames with Olive Oil and Baladi Bread,438,575,131.28,Typical portion,DEXTRA,https://dextra.fitness/egyptian-food-calories
+taameya,Taameya with Tahini and Baladi Bread,248,559,225.40,Baked recipe,DEXTRA,https://dextra.fitness/egyptian-food-calories
+shakshuka,Egyptian Shakshuka with Baladi Bread,480,488,101.67,Typical portion,DEXTRA,https://dextra.fitness/egyptian-food-calories
+bamia,Bamia and Beef Stew with Rice,696,596,85.63,Typical portion,DEXTRA,https://dextra.fitness/egyptian-food-calories
+kunafa,Kunafa,100,355,355.00,Reference per 100 g; fillings and syrup change values,Recipe Book - COST,https://www.cost.eu/uploads/2026/01/RECIPE_BOOK_BSBH_2025_WEB.pdf#page=36
+baked_sweet_potato,Baked Sweet Potato,100,90,90.00,Plain baked flesh per 100 g; toppings are not included,USDA FoodData Central,https://fdc.nal.usda.gov/
+umm_ali,Umm Ali,150,580,386.67,Example 150 g bowl; recipe-specific estimate,La Rose Wellness Hub,https://laroseclinics.com/en/articles/umm-ali-calories-weighed-recipe

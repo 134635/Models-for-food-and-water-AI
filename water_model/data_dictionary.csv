@@ -1,0 +1,4 @@
+field,role,type,unit,app_input,description
+age_years,feature,numeric,years,yes,Age in years; decimals for children under 2 (0.5 = 6 months)
+weight_kg,feature,numeric,kg,yes,Body weight in kilograms
+plain_water_liters_day,target,numeric,liters/day,no,Plain water reported on recall day; not total fluids or physiological need
